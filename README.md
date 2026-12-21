@@ -1,6 +1,8 @@
 # ComuniTree
 
-AN interactive website for leaving messages.
+![Screenshot of the website](./assets/shot.png)
+
+An interactive website for leaving messages.
 Made for day 7 of Advent YSWS by Hack Club
 
 ## How It Works
